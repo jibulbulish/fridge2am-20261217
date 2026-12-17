@@ -2,6 +2,9 @@
 """Smart fridge at 2 a.m.: the leftover cake files a restraining order."""
 # Fourth opening, family group chat, one sentence, instant punchline.
 # The cake as victim makes the fridge's judgement instantly quotable.
+# Four openings is surveillance footage the whole family can picture.
+# A restraining order is the fridge finally using its smart features.
+# Nobody confesses, which is exactly why the group chat explodes.
 import os
 from pathlib import Path
 TEXT = (
